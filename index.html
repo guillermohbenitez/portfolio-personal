@@ -1,0 +1,217 @@
+<!-- 
+ La estructura inicial la comencé con el atajo "!" que permite agregar metaetiquetas necesarias 
+ También mme gustaría aprender buenas prácticas acerca de comentarios, ya que colocar comentarios por todos lados no me parece  ameno a la legibilidad del código
+ -->
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Portafolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Saira+Stencil+One&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="hero">
+        <h1>Guillermo Benitez</h1>
+        <p>Desarrollador de Software en formación</p>
+      </div>
+    </header>
+    <nav>
+      <ul>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#tarjetas">Intereses</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <main>
+      <section id="sobre-mi">
+        <h2>Sobre mí</h2>
+
+        <div class="contenedor-sobre-mi">
+          <img src="img/perfil.jpg" alt="Foto de perfil de Guillermo Benitez" />
+
+          <div class="texto-sobre-mi">
+            <p>
+              Estudiante de la Tecnicatura Superior en Desarrollo de Software.
+              Me encanta la programación y el desarrollo web, así como temáticas
+              como el desarrollo orientado a ventas, la seguridad financiera y
+              la ciberseguridad en general.
+            </p>
+
+            <p>
+              Soy un apasionado de los videojuegos y también me gustaría
+              formarme en esa área, aunque actualmente estoy enfocado
+              principalmente en el desarrollo de software.
+            </p>
+
+            <p>
+              En este momento me encuentro aprendiendo tecnologías orientadas
+              tanto al Frontend como al Backend, con el objetivo de poder
+              desarrollar aplicaciones de manera fluida.
+            </p>
+
+            <p>
+              Además he realizado cursos en plataformas como Udemy, donde
+              aprendí lenguajes como Java y Javascript. Mi meta es continuar
+              creciendo profesionalmente y adquirir las herramientas necesarias
+              para desempeñarme como desarrollador.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="tarjetas">
+        <h2>Mis Intereses</h2>
+
+        <div class="contenedor-tarjetas">
+          <article class="tarjeta">
+            <img src="img/web.jpg" alt="Desarrollo web" />
+            <h3>Desarrollo Web</h3>
+            <p>
+              Me interesa crear aplicaciones utilizando lenguaje tanto de Front
+              como de Back.
+            </p>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/ciberseguridad.jpg" alt="Ciberseguridad" />
+            <h3>Ciberseguridad</h3>
+            <p>
+              Me interesa aprender sobre seguridad informática y protección de
+              sistemas.
+            </p>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/videojuegos.jpg" alt="Videojuegos" />
+            <h3>Videojuegos</h3>
+            <p>
+              Soy apasionado de los videojuegos y me gustaría explorar el
+              desarrollo de videojuegos en el futuro.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="habilidades">
+        <h2>Habilidades</h2>
+
+        <table>
+          <tr>
+            <th>Tecnologías que estoy aprendiendo</th>
+            <th>Tecnologías que quiero aprender</th>
+            <th>Hobbies</th>
+          </tr>
+
+          <tr>
+            <td>HTML</td>
+            <td>React</td>
+            <td>Videojuegos</td>
+          </tr>
+
+          <tr>
+            <td>Java</td>
+            <td>Node.js</td>
+            <td>Ver series</td>
+          </tr>
+
+          <tr>
+            <td>Javascript</td>
+            <td>Cobol</td>
+            <td>Mirar fútbol</td>
+          </tr>
+        </table>
+      </section>
+
+      <!--
+      Si bien esta sección originalmente estaba pensada para películas favoritas,
+      decidí incluir dos series y un videojuego porque considero que me representan mejor y no cambian el sentido del trabajo.
+      -->
+      <section id="peliculas">
+        <h2>Series y videojuegos favoritos</h2>
+
+        <div class="contenedor-peliculas">
+          <article class="pelicula">
+            <h3>Dark</h3>
+            <img src="img/dark.jpg" alt="Serie: Dark" />
+            <p>
+              La desaparición de dos adolescentes en un pueblo alemán desata una
+              saga familiar entre cuatro familiar con giros sobrenaturales.
+            </p>
+          </article>
+
+          <article class="pelicula">
+            <h3>La Maldición de Hill House</h3>
+            <img
+              src="img/hillhouse.jpg"
+              alt="Serie: La maldición de Hill House"
+            />
+            <p>
+              Entre el pasado y el presente, una familia confronta las memorias
+              de su viejo hogar y los terribles eventos que los hicieron huir de
+              él.
+            </p>
+          </article>
+
+          <article class="pelicula">
+            <h3>Alice: Madness Returns</h3>
+            <img src="img/alice.jpg" alt="Videojuego: Alice Madness Returns" />
+            <p>
+              Alice explora un País de las Maravillas corrompido por su propia
+              locura y recuerdos traumáticos, buscando la verdad sobre su
+              pasado.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <!-- Sección de formulario. La ubiqué más abajo considerando que quedaba mejor en cuanto a la distribución del diseño -->
+        <form>
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" required />
+
+          <label for="apellido">Apellido</label>
+          <input type="text" id="apellido" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" required />
+
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" />
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <!-- Sección de información personal con links a redes personales -->
+      <p>© 2026 - Guillermo Benitez</p>
+
+      <div class="redes">
+        <a href="https://github.com/guillermohbenitez" target="_blank" rel="noopener">
+          <i class="fab fa-github"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/guillehbenitez" target="_blank" rel="noopener">
+          <i class="fab fa-linkedin"></i>
+        </a>
+
+        <a href="https://www.instagram.com/guillehbenitez?igsh=MzNlNGNkZWQ4Mg==" target="_blank" rel="noopener">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
